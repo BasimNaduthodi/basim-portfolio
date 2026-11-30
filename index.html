@@ -71,6 +71,18 @@ a:hover .roll>span,button:hover .roll>span{transform:translateY(-100%)}
 .brand{display:block;text-decoration:none;line-height:0}.brand img{height:38px;width:auto;transition:opacity .3s,transform .5s var(--ease)}.brand:hover img{transform:rotate(-3deg) scale(1.04)}
 .brand i{color:var(--lav)}
 .links{display:flex;gap:4px}
+.jband{padding:clamp(40px,7vw,90px) max(5vw,18px)}
+.jcard{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center;padding:clamp(26px,4vw,48px);border-radius:28px;border:1px solid rgba(183,166,255,.22);background:radial-gradient(120% 140% at 100% 0%,rgba(47,27,123,.55),transparent 60%),#0f0d16;position:relative;overflow:hidden}
+.jk{color:var(--lav);font-size:14px;margin:0 0 10px}
+.jcard h2{font-family:var(--disp,Archivo),sans-serif;font-stretch:110%;font-weight:600;font-size:clamp(28px,3.6vw,44px);line-height:1.02;margin:0 0 14px;color:var(--ink)}
+.jp{color:var(--mute);font-size:16px;line-height:1.55;margin:0 0 24px;max-width:46ch}
+.jroute{display:flex;flex-direction:column;gap:0;align-items:flex-start;padding-left:8px}
+.jroute span{font-size:15px;color:var(--ink);padding:7px 14px;border:1px solid rgba(183,166,255,.25);border-radius:999px;background:rgba(255,255,255,.02)}
+.jroute span.q{background:var(--lav);color:#120d26;font-weight:700}
+.jroute i{display:block;width:2px;height:12px;margin-left:22px;background:repeating-linear-gradient(to bottom,rgba(183,166,255,.7) 0 3px,transparent 3px 6px)}
+@media(max-width:760px){.jcard{grid-template-columns:1fr}.jroute{flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px;padding:0}.jroute i{width:10px;height:2px;margin:0;background:rgba(183,166,255,.6)}.jroute span{font-size:13px;padding:5px 10px}}
+.links a.jl{color:var(--lav)}
+
 .links a{padding:12px 14px;text-decoration:none;font-weight:500;font-size:14.5px;color:var(--mute);transition:color .3s}
 .links a:hover{color:var(--ink)}
 .askbtn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 18px;border-radius:999px;background:var(--ink);color:#0A0A0C;font-weight:600;font-size:14.5px;transition:background .3s}
@@ -619,7 +631,7 @@ footer{padding:48px 0 28px;overflow:hidden}
 
 <header class="nav" id="nav">
   <a class="brand" href="#top" aria-label="Basim N, back to top"><img src="img/logo-sig.png" alt="Basim" width="1257" height="464"></a>
-  <nav class="links" aria-label="Sections"><a href="#work">Work</a><a href="#about">About</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+  <nav class="links" aria-label="Sections"><a href="#work">Work</a><a href="#about">About</a><a href="#process">Process</a><a href="#contact">Contact</a><a class="jl" href="/journey/">Play my journey</a></nav>
   <button class="askbtn" type="button" data-open-chat><span class="dot" aria-hidden="true"></span>Ask Sim</button>
 </header>
 
@@ -753,6 +765,11 @@ footer{padding:48px 0 28px;overflow:hidden}
   </div>
 </section>
 
+<section class="jband" aria-label="Play my journey"><div class="jcard">
+  <div class="jtxt"><p class="jk">A tiny 3D game</p><h2>Got three minutes? Ride through my career.</h2><p class="jp">Hop on a scooter from Malappuram to Kochi, Trivandrum and Bengaluru. Collect memories, dodge client feedback and race the Kochi metro.</p>
+  <a class="cta pri mag" href="/journey/"><span class="ct"><span data-t="Play my journey">Play my journey</span></span><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a></div>
+  <div class="jroute" aria-hidden="true"><span>Malappuram</span><i></i><span>Kondotty</span><i></i><span>Kochi</span><i></i><span>Trivandrum</span><i></i><span>Bengaluru</span><i></i><span>Kochi</span><i></i><span class="q">?</span></div>
+</div></section>
 <section class="contact" id="contact" aria-label="Contact">
   <div class="wrap">
     <div data-rv><h2>Got something tangled?<br><em>Let’s make it obvious.</em></h2><p class="sub">Hiring for UX/UI or product design? I’d love to hear what you’re building.</p></div>
