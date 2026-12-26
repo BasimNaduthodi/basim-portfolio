@@ -1,0 +1,82 @@
+.dvphone{position:relative;display:block;border:0;width:100%;max-width:355px;aspect-ratio:380/820;padding:0;border-radius:13% / 6.03%;cursor:zoom-in;background:linear-gradient(115deg,#46454b,#f6f1ff 4%,#686574 13%,#13121a 33%,#cebfdf 63%,#fff 72%,#76757d 87%,#262428);box-shadow:0 0 0 1px #0d0d0e,0 2px 0 1px #676470,0 4px 0 1px #111,0 30px 50px -13px #03010c7a;transition:scale .55s}
+.dvphone:before{content:'';position:absolute;inset:.52% 1.1%;border-radius:inherit;background:#050507;box-shadow:inset 0 0 0 1px #18181b}
+.dvphone:after,.dvphone i{content:'';position:absolute;background:linear-gradient(90deg,#282632,#d2cbd9,#32313a);top:28%;height:10%;width:1%;right:-.9%;border-radius:3px}
+.dvphone i{left:-.9%;top:21%;height:7%;box-shadow:0 4em 0 #504e57}
+.dvphone img,.art .dvphone img,.pair .dvphone img,.demo .dvphone img,.row .dvphone img{position:absolute;inset:1.51% 3.25%;width:93.5%;height:96.98%;border-radius:10.7% / 4.8%;box-shadow:none;outline:none;transform:none;max-width:none;object-fit:cover}
+.dvphone:hover{scale:1.035}
+.dvhero{display:flex;justify-content:center;align-items:center;gap:8%;background:#13101c url(studio.webp) center/cover}
+.dvphone{width:100%;display:block;max-width:325px;flex:none}
+.dvhero .dvphone{width:31%;max-width:390px;transform:translateY(13%) rotate(-11deg);box-shadow:-4px 4px 1px #605d65,-6px 7px 0 #16151b,-24px 34px 45px #0009}
+.dvhero .dvphone+button{transform:translateY(-10%) rotate(12deg)}
+.dvstory .row{display:flex;gap:4%;margin-top:56px}
+.dvstory .rule{flex:1;border-top:1px solid var(--line);padding-top:20px}
+.dvstory .num{display:block;font:600 clamp(36px,4.4vw,75px)/1 var(--serif);letter-spacing:-.05em;color:var(--lav);margin-bottom:20px}
+.dvstory h4{margin:0;font:550 23px var(--serif)}
+.dvstory .rule p{margin-top:8px;font-size:16.5px}
+.dvstory>.rule,.dvstory aside{display:grid;grid-template-columns:30% 1fr;gap:16px;margin-top:46px}
+.dvstory aside{border-top:1px solid var(--line);padding-top:26px}
+.dvstory aside b,.dvstory>.rule b{font:500 22px var(--serif);color:var(--lav)}
+.dvstory aside p,.dvstory>.rule p{grid-column:2;margin:0}
+.dvphones{display:flex;align-items:center;justify-content:center;gap:5%;margin:50px 0 0}
+.dvphones figure{margin:0;flex:1;max-width:310px}
+.dvphones figcaption{margin-top:28px;text-align:center;color:#c1bccc;font-size:15px;line-height:1.4}
+#dv2 .dvphones{background:radial-gradient(ellipse at center,#3e2e77,#191727 80%);border-radius:22px;padding:5%;gap:9%}
+#dv2 figure:nth-child(2){margin-top:7%}
+.dvfee{display:grid;grid-template-columns:30% 1fr;gap:6%;align-items:center;margin-top:54px}
+.dvfee .dvphones{margin:0}
+.ticket{background:#eeecf3;color:#15121f;padding:10%;transform:rotate(-4deg);font-size:clamp(14px,1.3vw,18px);box-shadow:0 20px 52px #0006;position:relative}
+.ticket strong{font:600 1.42em var(--serif)}
+.ticket small{display:block;margin-bottom:2em}
+.ticket div{display:flex;justify-content:space-between;padding:.5em 0;font-variant-numeric:tabular-nums}
+.ticket div:last-of-type{border-top:1px dashed;margin-top:.7em;padding-top:.8em;font-size:1.14em}
+.ticket em{display:block;color:#5730ac;font:1.7em var(--hand);text-align:right;margin-top:.5em}
+.ticket:after{content:'';position:absolute;top:99.8%;left:0;width:100%;height:10px;background:linear-gradient(135deg,#eeecf3 50%,transparent 51%) 0 0/16px 16px,linear-gradient(-135deg,#eeecf3 50%,transparent 51%) 0 0/16px 16px}
+#dv5 .dvphones{gap:3%}
+#dv5 figure{background:#191820;padding:4% 5% 2%;max-width:none;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;align-items:center}
+#dv5 .dvphone{margin-top:-81%}
+#dv5 figcaption{background:#191820;width:100%;z-index:1;padding:18px 0;margin:0}
+#dv5 .dvphone{clip-path:inset(45% -10% -5%)}
+#dv6 .dvphones{background:#14121b;border-radius:24px;padding:5% 4% 4%}
+#dvdemo .demo{display:flex;align-items:center;justify-content:space-evenly;gap:5%;border-block:1px solid var(--line);padding:62px 0}
+.demo>div{max-width:480px}
+.demo .tag{color:var(--lav);margin-bottom:20px}
+.demo .dvphone{width:min(31%,31vh)}
+.demo .strip{display:flex;gap:12px;margin-top:24px}
+.demo .strip button{border:1px solid #ffffff40;padding:10px 22px;border-radius:40px}
+.demo .strip button[aria-pressed=true],.demo #next{background:var(--lav);color:#111}
+.demo #caption{min-height:3.5em}
+.demo button:disabled{opacity:.45}
+#dv11>.rule p{font-size:clamp(22px,2.1vw,33px);line-height:1.34;color:var(--ink)}
+
+.dvstory .row+.row{margin-top:40px}
+.dvstory aside p+p{margin-top:0}
+.dvstory aside strong{color:var(--ink);font-weight:550}
+.dvflow{display:grid;gap:18px;margin-top:56px}
+.dvflow .lane{display:grid;grid-template-columns:30% 1fr;gap:16px;align-items:center;border-top:1px solid var(--line);padding-top:18px}
+.dvflow .lane b{font:500 22px var(--serif);color:var(--lav)}
+.dvflow ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px;counter-reset:f}
+.dvflow li{counter-increment:f;padding:9px 15px;border-radius:999px;border:1px solid var(--line);font-size:14px;color:#D2CDE0;white-space:nowrap}
+.dvflow li:before{content:counter(f,decimal-leading-zero);color:var(--mute);margin-right:8px;font-size:12px}
+.dvflow li:nth-child(3),.dvflow li:nth-child(7){border-style:dashed}
+.dvflow li:nth-child(8){background:var(--lav);color:#111;border-color:var(--lav)}.dvflow li:nth-child(8):before{color:#3a3360}
+@media(max-width:760px){
+.dvflow .lane{grid-template-columns:1fr}
+.dvflow li{font-size:13px;padding:8px 12px}
+
+.dvhero .dvphone{width:37%}
+.dvstory .row,.dvstory>.rule,.dvstory aside,.dvfee{display:block}
+.dvstory .row .rule,.dvstory aside p,.dvstory>.rule p{margin-top:16px}
+.dvstory .num{margin-bottom:9px}
+.dvstory .dvphones{margin-top:32px}
+.dvstory .dvphones figcaption{font-size:13px}
+.ticket{width:min(82%,300px);margin:0 auto 60px}
+#dv4 .dvphones,#dv6 .dvphones{flex-direction:column;gap:38px;padding:38px 0}
+#dv4 figure,#dv6 figure{width:68%}
+#dv5 figure{padding-inline:3%}
+#dv5 .dvphone{margin-top:-89%}
+#dv5 figcaption{padding:18px 0 8px}
+#dvdemo .demo{display:grid;gap:24px;padding:38px 0}
+.demo .dvphone{width:min(65%,28vh);margin:auto}
+.demo .strip button{padding:8px 16px}
+.dvstory{margin-top:72px}
+}
