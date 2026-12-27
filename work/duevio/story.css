@@ -96,3 +96,5 @@
 .dvfee .ticket{padding:28px 24px;font-size:14px}
 .dvfee .ticket strong{white-space:nowrap;font-size:1.3em}
 }
+
+#dvres .num{font-size:clamp(30px,2.9vw,48px);line-height:1.1}
