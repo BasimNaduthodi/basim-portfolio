@@ -80,3 +80,19 @@
 .demo .strip button{padding:8px 16px}
 .dvstory{margin-top:72px}
 }
+
+/* One grid for the whole story: the label column and the content column match .csec .hd (220px + 64px). */
+@media(min-width:900px){
+.dvstory>.rule,.dvstory aside,.dvflow .lane{grid-template-columns:220px minmax(0,1fr);column-gap:64px}
+.dvstory>.row,.dvstory>.dvfee{margin-left:284px}
+.dvstory>.row{gap:32px}
+}
+@media(min-width:761px) and (max-width:899px){
+.dvstory>.rule,.dvstory aside,.dvflow .lane{grid-template-columns:minmax(0,1fr)}
+.dvstory aside p,.dvstory>.rule p{grid-column:1}
+}
+@media(min-width:900px){
+.dvstory>.dvfee{grid-template-columns:38% minmax(0,1fr);gap:32px}
+.dvfee .ticket{padding:28px 24px;font-size:14px}
+.dvfee .ticket strong{white-space:nowrap;font-size:1.3em}
+}

@@ -1,0 +1,26 @@
+/* Cue case study. Builds on the .dvstory grid in work/duevio/story.css. */
+.dvhero.cqhero{background:radial-gradient(ellipse at 50% 40%,#3e2e77,#13101c 75%)}
+.cqflow li:nth-child(n){border-style:solid;background:none;color:#D2CDE0;border-color:var(--line)}
+.cqflow li:nth-child(n):before{color:var(--mute)}
+.cqflow li:last-child:nth-child(n){background:var(--lav);color:#111;border-color:var(--lav)}
+.cqflow li:last-child:nth-child(n):before{color:#3a3360}
+.cqpanel{background:#14121b;border-radius:24px;padding:5% 4% 4%}
+.cqtickets{background:radial-gradient(ellipse at center,#3e2e77,#191727 80%)}
+.cqsheets{display:flex;justify-content:center;align-items:flex-start;gap:5%;margin-top:50px}
+.cqsheets figure{margin:0;flex:1;max-width:390px}
+.cqsheets button{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:28px 28px 0 0;overflow:hidden;cursor:zoom-in;background:#17171D}
+.cqsheets img{display:block;width:100%;height:auto}
+.cqsheets figcaption,.cqwide figcaption{margin-top:18px;text-align:center;color:#c1bccc;font-size:15px;line-height:1.4}
+.cqwide{margin:44px auto 0;max-width:760px}
+.cqwide button{display:block;width:100%;padding:8px;border:0;border-radius:36px;background:#050507;box-shadow:0 0 0 1px #676470,0 30px 50px -13px #03010c;cursor:zoom-in}
+.cqwide img{display:block;width:100%;height:auto;border-radius:30px}
+#cqdemo .demo{display:flex;align-items:center;justify-content:space-evenly;gap:5%;border-block:1px solid var(--line);padding:62px 0}
+@media(max-width:760px){
+#cqdemo .demo{display:grid;gap:24px;padding:38px 0}
+.dvstory .cqpanel{flex-direction:column;gap:38px;padding:38px 0}
+.cqpanel figure{width:68%}
+.cqsheets{display:block;margin-top:32px}
+.cqsheets figure{margin:0 auto 32px}
+.cqwide button{padding:5px;border-radius:22px}
+.cqwide img{border-radius:18px}
+}
