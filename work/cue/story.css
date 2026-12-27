@@ -24,3 +24,5 @@
 .cqwide button{padding:5px;border-radius:22px}
 .cqwide img{border-radius:18px}
 }
+.cqsrc{color:var(--lav);text-underline-offset:3px;white-space:nowrap}
+#cq2 .num{white-space:nowrap}
